@@ -3,6 +3,8 @@ import { doc, onSnapshot } from 'firebase/firestore';
 import { db, firebaseSetupError } from './firebase';
 import BusBoard from './BusBoard';
 import CloudColorEditor from './CloudColorEditor';
+import CloudRouteOrder from './CloudRouteOrder';
+
 
 
 function validateBoard(data) {
@@ -190,11 +192,21 @@ export default function CloudBusBoard({ now }) {
         {state.fromCache
           ? '☁️ 顯示雲端快取；尚未確認是否為最新設定。'
           : '☁️ 巴士設定已從伺服器確認。'}
-        {' '}路線編輯尚未啟用。
-      </p>
+        {' '}已啟用分組內路線排序；新增及刪除尚未啟用。      </p>
 
       <BusBoard now={now} cloudData={state.board} readOnly />
       <CloudColorEditor
+  board={state.board}
+  fromCache={state.fromCache}
+/>
+<BusBoard now={now} cloudData={state.board} readOnly />
+
+<CloudColorEditor
+  board={state.board}
+  fromCache={state.fromCache}
+/>
+
+<CloudRouteOrder
   board={state.board}
   fromCache={state.fromCache}
 />

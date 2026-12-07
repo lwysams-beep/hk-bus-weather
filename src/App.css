@@ -633,3 +633,65 @@ body {
   opacity: 0.5;
   cursor: not-allowed;
 }
+
+.cloud-route-order {
+  margin-top: 12px;
+}
+
+.cloud-route-order p {
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.cloud-order-group {
+  margin-top: 14px;
+}
+
+.cloud-order-group h3 {
+  margin: 0 0 8px;
+  font-size: 15px;
+}
+
+.cloud-order-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 10px 0;
+  border-top: 1px solid #e2e9f1;
+}
+
+.cloud-order-name {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+  font-size: 14px;
+}
+
+.cloud-order-name span {
+  color: #526d82;
+  font-size: 12px;
+}
+
+.cloud-order-actions {
+  display: flex;
+  flex-shrink: 0;
+  gap: 6px;
+}
+
+.cloud-order-actions button {
+  width: 42px;
+  min-height: 42px;
+  border: 1px solid #cbd8e6;
+  border-radius: 9px;
+  background: white;
+  color: #29445e;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.cloud-order-actions button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
