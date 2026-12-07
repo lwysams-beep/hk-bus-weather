@@ -1,0 +1,93 @@
+.firebase-intro {
+  color: #687b92;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.firebase-form {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  margin-top: 14px;
+}
+
+.firebase-form label {
+  margin-top: 4px;
+  color: #29445e;
+  font-size: 13px;
+  font-weight: 650;
+}
+
+.firebase-form input {
+  width: 100%;
+  min-height: 42px;
+  padding: 8px 10px;
+  border: 1px solid #cbd8e8;
+  border-radius: 9px;
+  background: #fff;
+  color: #1d2d43;
+  font: inherit;
+  font-size: 14px;
+}
+
+.firebase-setup button {
+  min-height: 42px;
+  padding: 8px 14px;
+  border: 0;
+  border-radius: 9px;
+  background: #326ec5;
+  color: #fff;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 650;
+  cursor: pointer;
+}
+
+.firebase-form button {
+  margin-top: 7px;
+}
+
+.firebase-setup button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.firebase-setup .firebase-secondary {
+  border: 1px solid #d5e1ef;
+  background: #f2f6fb;
+  color: #285da9;
+}
+
+.firebase-signed-in {
+  margin-top: 12px;
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+
+.firebase-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.firebase-message {
+  margin-top: 12px;
+  padding: 10px;
+  border-radius: 9px;
+  background: #edf8f3;
+  color: #176b50;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.firebase-message.firebase-error {
+  background: #fff1ef;
+  color: #a13229;
+}
+
+.firebase-setup input:focus-visible,
+.firebase-setup button:focus-visible {
+  outline: 3px solid #86aef2;
+  outline-offset: 2px;
+}

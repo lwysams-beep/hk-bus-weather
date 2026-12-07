@@ -1,0 +1,588 @@
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  font-family: -apple-system, BlinkMacSystemFont, 'PingFang HK', 'Noto Sans TC',
+    'Microsoft JhengHei', sans-serif;
+  color: #1d2d43;
+  background: #edf3fa;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+}
+
+button {
+  font: inherit;
+}
+
+.page {
+  width: min(100%, 540px);
+  margin: 0 auto;
+  padding: max(18px, env(safe-area-inset-top)) 14px
+    max(24px, env(safe-area-inset-bottom));
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 4px 5px 16px;
+}
+
+.eyebrow {
+  color: #60738e;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.clock {
+  font-size: 38px;
+  font-weight: 750;
+  letter-spacing: 1px;
+  line-height: 1.2;
+  font-variant-numeric: tabular-nums;
+}
+
+.header-icon {
+  font-size: 36px;
+}
+
+.muted,
+.source-line,
+.footnote,
+footer,
+small {
+  color: #687b92;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.card {
+  background: #fff;
+  border: 1px solid #e1e9f2;
+  border-radius: 18px;
+  box-shadow: 0 4px 18px rgb(37 66 103 / 5%);
+  padding: 16px;
+  margin-bottom: 12px;
+}
+
+h2 {
+  margin: 0 0 12px;
+  font-size: 17px;
+}
+
+p {
+  margin: 6px 0;
+  line-height: 1.5;
+}
+
+.alert-card {
+  background: #fffaf0;
+  border-color: #f4dfac;
+  font-size: 14px;
+}
+
+.warning-list {
+  margin: 0 0 5px;
+  padding-left: 20px;
+  color: #a4491c;
+}
+
+.warning-list li {
+  margin-bottom: 4px;
+}
+
+.tip-area {
+  border-top: 1px solid #f2e8d4;
+  margin-top: 10px;
+  padding-top: 8px;
+}
+
+.tip + .tip {
+  margin-top: 10px;
+}
+
+.tip p {
+  white-space: pre-wrap;
+}
+
+.error-text {
+  color: #b14338;
+  font-size: 12px;
+}
+
+.location {
+  padding: 12px 0;
+  border-top: 1px solid #edf0f5;
+}
+
+.location-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.toggle {
+  border: 0;
+  border-radius: 9px;
+  background: #edf4ff;
+  color: #285da9;
+  padding: 8px 10px;
+  font-size: 12px;
+  font-weight: 650;
+  cursor: pointer;
+}
+
+.toggle:focus-visible {
+  outline: 3px solid #86aef2;
+  outline-offset: 2px;
+}
+
+.temperature-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.temperature-grid > div {
+  min-width: 0;
+}
+
+.temperature-grid .label {
+  display: block;
+  min-height: 32px;
+  color: #718198;
+  font-size: 11px;
+  line-height: 1.3;
+}
+
+.temperature-grid strong {
+  display: block;
+  font-size: 25px;
+  line-height: 1.2;
+  font-variant-numeric: tabular-nums;
+}
+
+.source-line {
+  margin: 7px 0 0;
+}
+
+.chart {
+  margin-top: 14px;
+  padding: 12px;
+  border-radius: 12px;
+  background: #f5f8fd;
+}
+
+.chart-title {
+  font-size: 12px;
+  color: #526783;
+  font-weight: 600;
+}
+
+.chart svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-top: 4px;
+}
+
+.chart svg text {
+  fill: #6b7d94;
+  font-size: 11px;
+}
+
+.axis {
+  stroke: #cad7e7;
+  stroke-width: 1;
+}
+
+.chart-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 14px;
+  font-size: 12px;
+  color: #53657b;
+}
+
+.dot {
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+}
+
+.orange {
+  background: #ed8b31;
+}
+
+.purple {
+  background: #8a58c9;
+}
+
+.uv-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  border-top: 1px solid #edf0f5;
+  padding-top: 14px;
+}
+
+.uv-value {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+  white-space: nowrap;
+}
+
+.uv-value strong {
+  font-size: 25px;
+}
+
+.uv-value span {
+  font-size: 13px;
+  color: #526783;
+}
+
+.footnote {
+  margin-top: 14px;
+}
+
+.bus-placeholder p {
+  color: #687b92;
+  font-size: 13px;
+}
+
+footer {
+  padding: 2px 4px 8px;
+  text-align: center;
+}
+
+/* ========================================
+   整體視覺更新
+   ======================================== */
+
+:root {
+  background: #edf3f8;
+}
+
+body {
+  background: radial-gradient(
+      circle at 8% 0%,
+      rgba(184, 215, 244, 0.35),
+      transparent 28rem
+    ),
+    #edf3f8;
+}
+
+.page {
+  padding-left: 14px;
+  padding-right: 14px;
+}
+
+.header {
+  padding: 8px 5px 18px;
+}
+
+.eyebrow {
+  letter-spacing: 0.08em;
+}
+
+.clock {
+  color: #173450;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+}
+
+.card {
+  border: 1px solid rgba(208, 222, 236, 0.8);
+  border-radius: 20px;
+  box-shadow: 0 8px 28px rgba(35, 62, 92, 0.07);
+}
+
+.card h2 {
+  color: #203c58;
+  letter-spacing: -0.01em;
+}
+
+/* 警告區仍然與普通天氣背景清楚分開 */
+.alert-card {
+  background: #fff9ee;
+  border-color: #f1dfbb;
+}
+
+/* ========================================
+     兩地天氣卡片
+     ======================================== */
+
+.weather-location {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  margin: 10px 0;
+  padding: 14px;
+  border: 1px solid rgba(154, 183, 208, 0.3);
+  border-radius: 16px;
+  color: #183b56;
+  background: #edf2f6;
+}
+
+/* 裝飾只在背景層，不擋文字及按鈕 */
+.weather-location::before,
+.weather-location::after {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  pointer-events: none;
+}
+
+.weather-location .location-heading {
+  position: relative;
+  margin-bottom: 10px;
+}
+
+.weather-location .location-heading strong {
+  color: #183b56;
+  font-size: 15px;
+}
+
+.weather-location .toggle {
+  background: rgba(255, 255, 255, 0.76);
+  color: #28588a;
+}
+
+.weather-location .temperature-grid {
+  position: relative;
+  margin-top: 14px;
+  padding: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.72);
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.72);
+}
+
+.weather-location .temperature-grid .label {
+  color: #536c82;
+}
+
+.weather-location .temperature-grid strong {
+  color: #1d3d59;
+}
+
+.weather-location .source-line {
+  color: #526d82;
+}
+
+.weather-condition {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  min-height: 42px;
+}
+
+.weather-condition-icon {
+  display: grid;
+  place-items: center;
+  flex: 0 0 38px;
+  width: 38px;
+  height: 38px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.7);
+  font-size: 21px;
+}
+
+.weather-condition strong,
+.weather-wind-label {
+  color: #254762;
+  font-size: 13px;
+}
+
+.weather-condition small {
+  display: block;
+  margin-top: 2px;
+  color: #526d82;
+  font-size: 11px;
+}
+
+.weather-location .chart {
+  position: relative;
+  background: rgba(255, 255, 255, 0.9);
+}
+
+.weather-location .error-text {
+  position: relative;
+  color: #a92e26;
+}
+
+/* 晴天 */
+.weather-sunny {
+  background: linear-gradient(135deg, #dcefff 0%, #fff2cf 100%);
+}
+
+.weather-sunny::before {
+  width: 105px;
+  height: 105px;
+  top: -35px;
+  right: 5px;
+  border-radius: 50%;
+  background: rgba(255, 204, 93, 0.34);
+  box-shadow: 0 0 0 18px rgba(255, 224, 153, 0.18);
+}
+
+/* 陰天、多雲及霧 */
+.weather-cloudy {
+  background: linear-gradient(135deg, #e5edf4 0%, #f3f5f7 100%);
+}
+
+.weather-cloudy::before {
+  width: 140px;
+  height: 52px;
+  top: 4px;
+  right: -28px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.62);
+  box-shadow: -50px 17px 0 rgba(255, 255, 255, 0.35);
+}
+
+/* 雨天 */
+.weather-rainy {
+  background: linear-gradient(135deg, #d8e7f2 0%, #e7edf4 100%);
+}
+
+.weather-rainy::before {
+  inset: 0;
+  opacity: 0.22;
+  background: repeating-linear-gradient(
+    115deg,
+    transparent 0,
+    transparent 17px,
+    #88acc7 18px,
+    transparent 20px,
+    transparent 34px
+  );
+}
+
+/* 大風 */
+.weather-windy {
+  background-image: repeating-linear-gradient(
+      170deg,
+      transparent 0,
+      transparent 24px,
+      rgba(107, 166, 175, 0.18) 25px,
+      transparent 27px,
+      transparent 49px
+    ),
+    linear-gradient(135deg, #d8f0ee 0%, #e5eff8 100%);
+}
+
+/* 雨天同時大風：保留雨背景，不覆蓋掉雨線 */
+.weather-rainy.weather-windy {
+  background-image: linear-gradient(135deg, #d8e7f2 0%, #e7edf4 100%);
+}
+
+/* 夜間採用較柔和的藍紫色，文字仍保持深色 */
+.weather-night:not(.weather-unknown) {
+  border-color: #c8d4e8;
+  background-color: #e2e8f5;
+  background-image: linear-gradient(135deg, #d9e3f2 0%, #e9e5f3 100%);
+}
+
+.weather-night.weather-rainy {
+  background-image: linear-gradient(135deg, #d6e0ed 0%, #e1e5f0 100%);
+}
+
+.weather-night.weather-windy:not(.weather-rainy) {
+  background-image: repeating-linear-gradient(
+      170deg,
+      transparent 0,
+      transparent 24px,
+      rgba(107, 142, 175, 0.16) 25px,
+      transparent 27px,
+      transparent 49px
+    ),
+    linear-gradient(135deg, #dbe8ef 0%, #e7e5f3 100%);
+}
+
+.weather-night.weather-sunny::before {
+  width: 60px;
+  height: 60px;
+  top: -14px;
+  right: 16px;
+  background: rgba(255, 255, 255, 0.65);
+  box-shadow: 0 0 0 12px rgba(255, 255, 255, 0.16);
+}
+
+/* 狀態未知時使用中性背景 */
+.weather-unknown {
+  background: #edf1f4;
+}
+
+/* 紫外線區 */
+.uv-row {
+  margin-top: 14px;
+  padding: 14px;
+  border: 0;
+  border-radius: 14px;
+  background: #fff8e9;
+}
+
+.uv-value strong {
+  color: #a75c16;
+}
+
+.footnote {
+  margin-top: 12px;
+}
+
+.board-check-intro {
+  color: #687b92;
+  font-size: 13px;
+}
+
+.board-check button {
+  min-height: 42px;
+  margin-top: 10px;
+  padding: 8px 14px;
+  border: 0;
+  border-radius: 9px;
+  background: #326ec5;
+  color: white;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 650;
+  cursor: pointer;
+}
+
+.board-check button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.board-check button:focus-visible {
+  outline: 3px solid #86aef2;
+  outline-offset: 2px;
+}
+
+.board-check-result {
+  margin-top: 12px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: #f3f7fc;
+  color: #29445e;
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+
+.cloud-board-status {
+  margin: 12px 4px 6px;
+  color: #526d82;
+  font-size: 12px;
+  line-height: 1.5;
+}

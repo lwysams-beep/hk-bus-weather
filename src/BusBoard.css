@@ -1,0 +1,445 @@
+.bus-board-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.bus-board-heading h2 {
+  margin: 0;
+}
+
+.bus-heading-actions {
+  display: flex;
+  gap: 6px;
+}
+
+.bus-small-button,
+.bus-manage-actions button {
+  min-height: 36px;
+  border: 1px solid #d8e5f5;
+  border-radius: 9px;
+  background: #f2f7ff;
+  color: #285da9;
+  padding: 6px 9px;
+  font-size: 12px;
+  font-weight: 650;
+  cursor: pointer;
+}
+
+.bus-small-button:disabled,
+.bus-manage-actions button:disabled,
+.bus-form button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.bus-caption,
+.bus-status,
+.bus-empty {
+  color: #687b92;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.bus-caption {
+  margin: 8px 0 12px;
+}
+
+.bus-empty {
+  padding: 10px 0 2px;
+}
+
+.bus-group {
+  margin-top: 16px;
+}
+
+.bus-group h3 {
+  margin: 0 0 8px;
+  font-size: 15px;
+}
+
+.bus-row {
+  display: grid;
+  grid-template-columns: 58px minmax(0, 1fr) minmax(78px, auto);
+  gap: 4px 8px;
+  align-items: start;
+  padding: 12px 0;
+  border-top: 1px solid #edf0f5;
+}
+
+.bus-route-number {
+  color: #244c87;
+  font-size: 23px;
+  font-weight: 800;
+  line-height: 1.1;
+  overflow-wrap: anywhere;
+}
+
+.bus-route-details {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+  font-size: 13px;
+  line-height: 1.35;
+}
+
+.bus-route-details span,
+.bus-route-details small {
+  color: #687b92;
+  overflow-wrap: anywhere;
+}
+
+.bus-route-details small {
+  font-size: 11px;
+}
+
+.bus-eta {
+  min-width: 0;
+  max-width: 135px;
+  text-align: right;
+}
+
+.bus-first {
+  color: #166b5c;
+  font-size: 18px;
+  font-weight: 800;
+  line-height: 1.25;
+}
+
+.bus-later,
+.bus-note {
+  margin-top: 4px;
+  color: #687b92;
+  font-size: 11px;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+
+.bus-update {
+  grid-column: 1 / -1;
+  color: #8291a2;
+  font-size: 10px;
+  text-align: right;
+}
+
+.bus-error {
+  color: #b14338;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.bus-settings-panel {
+  margin-top: 18px;
+  padding-top: 16px;
+  border-top: 1px solid #dfe8f2;
+}
+
+.bus-settings-panel h3 {
+  margin: 0 0 8px;
+  font-size: 15px;
+}
+
+.bus-form {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.bus-form label {
+  display: block;
+  margin-top: 8px;
+  font-size: 13px;
+  font-weight: 650;
+}
+
+.bus-form input,
+.bus-form select {
+  width: 100%;
+  min-height: 42px;
+  border: 1px solid #cbd8e8;
+  border-radius: 9px;
+  background: #fff;
+  color: #1d2d43;
+  padding: 8px 10px;
+  font: inherit;
+  font-size: 14px;
+}
+
+.bus-search-row {
+  display: flex;
+  gap: 8px;
+  margin-top: 7px;
+}
+
+.bus-search-row input {
+  min-width: 0;
+}
+
+.bus-search-row button,
+.bus-add-button {
+  min-height: 42px;
+  border: 0;
+  border-radius: 9px;
+  background: #326ec5;
+  color: #fff;
+  padding: 8px 14px;
+  font-size: 14px;
+  font-weight: 650;
+  cursor: pointer;
+}
+
+.bus-search-row button {
+  flex-shrink: 0;
+}
+
+.bus-add-button {
+  margin-top: 8px;
+}
+
+.bus-form-message {
+  color: #365a84;
+  font-size: 12px;
+}
+
+.bus-manage {
+  margin-top: 20px;
+  padding-top: 16px;
+  border-top: 1px solid #edf0f5;
+}
+
+.bus-manage h4 {
+  margin: 14px 0 6px;
+  font-size: 13px;
+}
+
+.bus-manage-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 9px 0;
+  border-bottom: 1px solid #edf0f5;
+}
+
+.bus-manage-name {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  min-width: 0;
+  font-size: 12px;
+  overflow-wrap: anywhere;
+}
+
+.bus-manage-name span {
+  color: #687b92;
+}
+
+.bus-manage-actions {
+  display: flex;
+  flex-shrink: 0;
+  gap: 4px;
+}
+
+.bus-manage-actions .bus-delete {
+  background: #fff4f2;
+  border-color: #f0d4cf;
+  color: #b14338;
+}
+
+.bus-board button:focus-visible,
+.bus-board input:focus-visible,
+.bus-board select:focus-visible {
+  outline: 3px solid #86aef2;
+  outline-offset: 2px;
+}
+
+@media (max-width: 360px) {
+  .bus-row {
+    grid-template-columns: 48px minmax(0, 1fr) minmax(68px, auto);
+    gap: 4px 6px;
+  }
+
+  .bus-route-number {
+    font-size: 20px;
+  }
+
+  .bus-first {
+    font-size: 16px;
+  }
+}
+
+/* ========================================
+   地點分組顏色
+   ======================================== */
+
+.group-color-blue {
+  --group-accent: #2868ad;
+  --group-background: #edf5ff;
+  --group-border: #cfe0f5;
+}
+
+.group-color-purple {
+  --group-accent: #7651a4;
+  --group-background: #f5effc;
+  --group-border: #e3d6f2;
+}
+
+.group-color-teal {
+  --group-accent: #17786e;
+  --group-background: #eaf8f5;
+  --group-border: #cce9e2;
+}
+
+.group-color-orange {
+  --group-accent: #a65722;
+  --group-background: #fff3e9;
+  --group-border: #f4ddc7;
+}
+
+.group-color-rose {
+  --group-accent: #a24768;
+  --group-background: #fff0f4;
+  --group-border: #f1d4de;
+}
+
+.group-color-slate {
+  --group-accent: #4e6883;
+  --group-background: #eef3f7;
+  --group-border: #d7e1e9;
+}
+
+.bus-group {
+  margin-top: 14px;
+  padding: 12px;
+  border: 1px solid var(--group-border);
+  border-left: 4px solid var(--group-accent);
+  border-radius: 15px;
+  background: var(--group-background);
+}
+
+.bus-group h3 {
+  margin: 0 0 8px;
+  color: var(--group-accent);
+  font-size: 15px;
+  font-weight: 800;
+  overflow-wrap: anywhere;
+}
+
+/* ========================================
+     巴士路線行
+     ======================================== */
+
+.bus-row {
+  margin-top: 7px;
+  padding: 12px 10px 9px;
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.82);
+}
+
+.bus-route-number {
+  color: var(--group-accent, #244c87);
+  letter-spacing: -0.03em;
+}
+
+.bus-route-details strong {
+  color: #203b55;
+}
+
+.bus-route-details small {
+  color: #62798f;
+}
+
+.bus-first {
+  color: #176d5f;
+  font-variant-numeric: tabular-nums;
+}
+
+.bus-update {
+  padding-top: 2px;
+}
+
+.bus-small-button {
+  border-radius: 10px;
+  background: #f2f6fb;
+}
+
+.bus-settings-panel {
+  margin-top: 20px;
+}
+
+.bus-settings-panel h3 {
+  color: #203c58;
+}
+
+/* ========================================
+     分組顏色選擇
+     ======================================== */
+
+.group-color-settings {
+  display: grid;
+  gap: 8px;
+  margin: 10px 0 16px;
+}
+
+.group-color-setting {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 9px 10px;
+  border: 1px solid #e2eaf2;
+  border-radius: 11px;
+  background: #f8fafc;
+  font-size: 13px;
+}
+
+.group-color-setting > span {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+  color: #29445e;
+  font-weight: 650;
+  overflow-wrap: anywhere;
+}
+
+.group-color-dot {
+  display: inline-block;
+  flex: 0 0 12px;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--group-accent);
+}
+
+.group-color-setting select {
+  flex: 0 0 auto;
+  max-width: 48%;
+  min-height: 38px;
+  padding: 6px 8px;
+  border: 1px solid #cbd8e8;
+  border-radius: 9px;
+  background: #fff;
+  color: #28435d;
+  font: inherit;
+  font-size: 12px;
+}
+
+.group-color-setting select:focus-visible {
+  outline: 3px solid #86aef2;
+  outline-offset: 2px;
+}
+
+@media (max-width: 360px) {
+  .bus-group {
+    padding: 9px;
+  }
+
+  .bus-row {
+    padding-left: 8px;
+    padding-right: 8px;
+  }
+}
