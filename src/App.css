@@ -695,3 +695,94 @@ body {
   opacity: 0.4;
   cursor: not-allowed;
 }
+
+.cloud-route-delete {
+  margin-top: 12px;
+}
+
+.cloud-route-delete p,
+.cloud-route-delete label,
+.cloud-route-delete dl {
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.cloud-route-delete label {
+  display: block;
+  margin-top: 12px;
+  font-weight: 600;
+}
+
+.cloud-route-delete select {
+  display: block;
+  width: 100%;
+  min-height: 42px;
+  margin-top: 5px;
+  padding: 8px 10px;
+  border: 1px solid #cbd8e6;
+  border-radius: 9px;
+  background: white;
+  color: #29445e;
+  font: inherit;
+}
+
+.cloud-route-delete button {
+  min-height: 42px;
+  padding: 8px 14px;
+  border: 1px solid #cbd8e6;
+  border-radius: 9px;
+  background: white;
+  color: #29445e;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.cloud-delete-review {
+  margin-top: 12px;
+}
+
+.cloud-route-delete button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.cloud-delete-confirm {
+  margin-top: 14px;
+  padding: 14px;
+  border: 1px solid #efc7c7;
+  border-radius: 10px;
+  background: #fff8f8;
+}
+
+.cloud-delete-confirm h3 {
+  margin: 0 0 10px;
+  font-size: 15px;
+}
+
+.cloud-delete-confirm dl {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 6px 12px;
+}
+
+.cloud-delete-confirm dt {
+  font-weight: 600;
+}
+
+.cloud-delete-confirm dd {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.cloud-delete-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.cloud-delete-actions .cloud-delete-danger {
+  border-color: #b83232;
+  background: #b83232;
+  color: white;
+}

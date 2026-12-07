@@ -4,6 +4,8 @@ import { db, firebaseSetupError } from './firebase';
 import BusBoard from './BusBoard';
 import CloudColorEditor from './CloudColorEditor';
 import CloudRouteOrder from './CloudRouteOrder';
+import CloudRouteDelete from './CloudRouteDelete';
+
 
 
 
@@ -192,7 +194,7 @@ export default function CloudBusBoard({ now }) {
         {state.fromCache
           ? '☁️ 顯示雲端快取；尚未確認是否為最新設定。'
           : '☁️ 巴士設定已從伺服器確認。'}
-        {' '}已啟用分組內路線排序；新增及刪除尚未啟用。      </p>
+        {' '}已啟用顏色、排序及路線刪除；新增尚未啟用。      </p>
 
       <BusBoard now={now} cloudData={state.board} readOnly />
       <CloudColorEditor
@@ -210,6 +212,11 @@ export default function CloudBusBoard({ now }) {
   board={state.board}
   fromCache={state.fromCache}
 />
+<CloudRouteDelete
+  board={state.board}
+  fromCache={state.fromCache}
+/>
+
 
     </>
   );
