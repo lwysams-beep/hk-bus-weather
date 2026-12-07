@@ -21,7 +21,7 @@ let firebaseSetupError = "";
 if (missingFields.length > 0) {
   firebaseSetupError =
     `Firebase 設定未填妥：${missingFields.join("、")}。` +
-    "請檢查 .env.local，並重新啟動開發伺服器。";
+    "請檢查 .env.local，重新啟動開發伺服器。";
 } else {
   try {
     const app = getApps().length > 0 ? getApp() : initializeApp(firebaseConfig);
