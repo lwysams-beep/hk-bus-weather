@@ -2,12 +2,13 @@ import { initializeApp, getApp, getApps } from "firebase/app";
 import { getAuth } from "firebase/auth";
 import { getFirestore } from "firebase/firestore";
 
-const firebaseConfig = { 
-  apiKey: import.meta.env.VITE_FIREBASE_API_KEY,
-  authDomain: import.meta.env.VITE_FIREBASE_AUTH_DOMAIN,
-  projectId: import.meta.env.VITE_FIREBASE_PROJECT_ID,
-  appId: import.meta.env.VITE_FIREBASE_APP_ID,
+const firebaseConfig = {
+  apiKey: "AIzaSyBQRe_Ggjc-w3TJ37n2aCmqXM_71YJPxU8",
+  authDomain: "hk-bus-weather.firebaseapp.com",
+  projectId: "hk-bus-weather",
+  appId: "1:1057495317139:web:e1dbe81dc653ccb382ab66",
 };
+
 
 const missingFields = Object.entries(firebaseConfig)
   .filter(([, value]) => !value || String(value).trim() === "")
