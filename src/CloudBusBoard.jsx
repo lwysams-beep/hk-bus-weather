@@ -1,8 +1,9 @@
 import { useEffect, useState } from 'react';
 import { doc, onSnapshot } from 'firebase/firestore';
-
 import { db, firebaseSetupError } from './firebase';
 import BusBoard from './BusBoard';
+import CloudColorEditor from './CloudColorEditor';
+
 
 function validateBoard(data) {
   if (!data || data.schemaVersion !== 1) {
@@ -189,10 +190,15 @@ export default function CloudBusBoard({ now }) {
         {state.fromCache
           ? '☁️ 顯示雲端快取；尚未確認是否為最新設定。'
           : '☁️ 巴士設定已從伺服器確認。'}
-        {' '}目前為唯讀測試。
+        {' '}路線編輯尚未啟用。
       </p>
 
       <BusBoard now={now} cloudData={state.board} readOnly />
+      <CloudColorEditor
+  board={state.board}
+  fromCache={state.fromCache}
+/>
+
     </>
   );
 }

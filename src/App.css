@@ -586,3 +586,50 @@ body {
   font-size: 12px;
   line-height: 1.5;
 }
+
+.cloud-color-editor {
+  margin-top: 12px;
+}
+
+.cloud-color-editor p,
+.cloud-color-editor label {
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.cloud-color-editor label {
+  display: block;
+  margin-top: 12px;
+  font-weight: 600;
+}
+
+.cloud-color-editor select {
+  display: block;
+  width: 100%;
+  min-height: 42px;
+  margin-top: 5px;
+  padding: 8px 10px;
+  border: 1px solid #cbd8e6;
+  border-radius: 9px;
+  background: white;
+  color: #29445e;
+  font: inherit;
+}
+
+.cloud-color-editor button {
+  min-height: 42px;
+  margin-top: 14px;
+  padding: 8px 14px;
+  border: 0;
+  border-radius: 9px;
+  background: #326ec5;
+  color: white;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.cloud-color-editor button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
