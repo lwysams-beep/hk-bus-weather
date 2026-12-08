@@ -10,17 +10,17 @@ import BoardMigration from './BoardMigration';
 const LOCATIONS = [
   {
     id: 'location-1',
-    name: '上水',
-    station: '上水',
-    latitude: 22.501,
-    longitude: 114.127,
+    name: '屯門',
+    station: '屯門',
+    latitude: 22.407,
+    longitude: 113.970,
   },
   {
     id: 'location-2',
-    name: '沙田',
-    station: '沙田',
-    latitude: 22.382,
-    longitude: 114.195,
+    name: '粉嶺',
+    station: '上水',
+    latitude: 22.487,
+    longitude: 114.142,
   },
 ];
 
@@ -120,7 +120,7 @@ function forecastUrl(location) {
     longitude: String(location.longitude),
     current: 'weather_code,wind_speed_10m,is_day',
     hourly: 'temperature_2m',
-    daily: 'temperature_2m_max',
+    daily: 'temperature_2m_max,uv_index_max',
 
     timezone: HK_TIME_ZONE,
     forecast_days: '2',
@@ -529,6 +529,10 @@ function LocationWeather({ location, current, now }) {
   const todayHigh =
     dayIndex >= 0 ? forecastData?.daily?.temperature_2m_max?.[dayIndex] : null;
 
+    // <--- 新增：提取今日預測最高紫外線指數 --->
+  const todayUvMax =
+  dayIndex >= 0 ? forecastData?.daily?.uv_index_max?.[dayIndex] : null;
+
   const targetTime = `${targetDate}T17:00`;
   const fiveIndex = forecastData?.hourly?.time?.indexOf(targetTime) ?? -1;
   const fiveTemperature =
@@ -588,6 +592,10 @@ function LocationWeather({ location, current, now }) {
         <div>
           <span className="label">今日預測最高</span>
           <strong>{formatTemperature(todayHigh)}</strong>
+        </div>
+        <div>
+          <span className="label">今日最高紫外線</span>
+          <strong>{typeof todayUvMax === 'number' ? todayUvMax.toFixed(1) : '—'}</strong>
         </div>
         <div>
           <span className="label">
