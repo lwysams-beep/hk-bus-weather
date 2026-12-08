@@ -201,12 +201,6 @@ export default function CloudBusBoard({ now }) {
   board={state.board}
   fromCache={state.fromCache}
 />
-<BusBoard now={now} cloudData={state.board} readOnly />
-
-<CloudColorEditor
-  board={state.board}
-  fromCache={state.fromCache}
-/>
 
 <CloudRouteOrder
   board={state.board}
